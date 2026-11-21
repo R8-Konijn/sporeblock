@@ -70,11 +70,11 @@
     "block_properties": false,
     "mod_name": true
   },
-  "gravestone": {
-    "grave": true
-  },
   "tiabfix": {
     "entity_accel": true
+  },
+  "corpse": {
+    "corpse": true
   },
   "item_descriptions": {
     "block_descriptions": true,

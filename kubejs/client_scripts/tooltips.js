@@ -43,4 +43,9 @@ ItemEvents.modifyTooltips(event => {
   event.add('spore:hardening_agent', '\u00a77+20% probability for the crafted weapon or armor to have improved the durability.')
   event.add('spore:sharpening_agent', '\u00a77+25% probability for the crafted weapon or armor to not have any lost durability.')
   event.add('spore:integrating_agent', '\u00a77+30% probability for the crafted weapon or armor to have improved damage or protection.')
-  event.add('spore:surgery_table', '\u00a77Click on the three papers to change the crafting mode.')})
+  event.add('spore:surgery_table', '\u00a77Click on the three papers to change the crafting mode.')
+  event.add('create:item_vault','\u00a77Mounds cannot grow on Item Vaults.')
+  const FOOD_LIST = ['spore:decayed_limbs', 'spore:stuffed_abomination', 'spore:fried_wing_membrane', 'spore:brain_noodles', 'spore:milky_sack', 'spore:vigil_eye_soup', 'spore:roasted_tumor', 'spore:roasted_heart_kebab', 'spore:heart_kebab', 'spore:sausage', 'spore:fiber_stew', 'spore:eldritch_sushi', 'spore:amalgamated_roast', 'spore:fleshy_ribs', 'spore:fungal_burger', 'spore:fungal_sauce', 'spore:slice_of_heartpie', 'spore:organoid_soup', 'spore:tendon_gum', 'spore:biomass_bacon']
+  FOOD_LIST.forEach(id => {
+    event.add(id, '\u00a77You can eat this!')
+  })})

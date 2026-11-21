@@ -32,3 +32,29 @@ craftingTable.addShapeless("bile_vial", <item:spore:bile_vial>*3, [<item:spore:c
 //Gas Mask
 craftingTable.remove(<item:spore:gas_mask>);
 craftingTable.addShaped("gas_mask", <item:spore:gas_mask>, [[<item:minecraft:iron_nugget>, <item:minecraft:iron_nugget>, <item:minecraft:iron_nugget>], [<item:minecraft:iron_nugget>, <item:minecraft:glass_pane>,<item:minecraft:iron_nugget>], [<tag:item:minecraft:wool>,<item:create:iron_sheet>,<tag:item:minecraft:wool>]]);
+
+//Foods tag
+<tag:item:c:foods>.add(<item:spore:biomass>);
+<tag:item:c:foods>.add(<item:spore:tendon_gum>);
+<tag:item:c:foods>.add(<item:spore:fried_wing_membrane>);
+<tag:item:c:foods>.add(<item:spore:brain_noodles>);
+<tag:item:c:foods>.add(<item:spore:vigil_eye_soup>);
+<tag:item:c:foods>.add(<item:spore:roasted_tumor>);
+<tag:item:c:foods>.add(<item:spore:roasted_heart_kebab>);
+<tag:item:c:foods>.add(<item:spore:heart_kebab>);
+<tag:item:c:foods>.add(<item:spore:fiber_stew>);
+<tag:item:c:foods>.add(<item:spore:sausage>);
+<tag:item:c:foods>.add(<item:spore:decayed_limbs>);
+<tag:item:c:foods>.add(<item:spore:stuffed_abomination>);
+<tag:item:c:foods>.add(<item:spore:amalgamated_roast>);
+<tag:item:c:foods>.add(<item:spore:fleshy_ribs>);
+<tag:item:c:foods>.add(<item:spore:fungal_burger>);
+<tag:item:c:foods>.add(<item:spore:slice_of_heartpie>);
+<tag:item:c:foods>.add(<item:spore:fungal_sauce>);
+<tag:item:c:foods>.add(<item:spore:organoid_soup>);
+<tag:item:c:foods>.add(<item:spore:milky_sack>);
+<tag:item:c:foods>.add(<item:spore:eldritch_sushi>);
+
+//Bile Bucket recipes replacements
+<recipetype:create:filling>.addJsonRecipe("create/filling/gastric_reagent", {type: "create:filling", results: [{id: "spore:gastric_reagent"}], ingredients: [{item: "spore:symbiotic_reagent"}, {type: "neoforge:single", fluid: "spore:bile", amount: 3000}]});
+<recipetype:create:filling>.addJsonRecipe("create/filling/bile_tumor", {type: "create:filling", results: [{id: "spore:bile_tumor"}], ingredients: [{item: "spore:tumor"}, {type: "neoforge:single", fluid: "spore:bile", amount: 125}]});
