@@ -83,7 +83,7 @@
 	#Damage dealt by active Crushing Wheels.
 	# Default: 4
 	# Range: > 0
-	crushingDamage = 4
+	crushingDamage = 2
 	#.
 	#[in Revolutions per Minute]
 	#Maximum allowed rotation speed for any Kinetic Block.

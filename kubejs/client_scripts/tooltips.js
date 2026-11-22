@@ -48,4 +48,5 @@ ItemEvents.modifyTooltips(event => {
   const FOOD_LIST = ['spore:decayed_limbs', 'spore:stuffed_abomination', 'spore:fried_wing_membrane', 'spore:brain_noodles', 'spore:milky_sack', 'spore:vigil_eye_soup', 'spore:roasted_tumor', 'spore:roasted_heart_kebab', 'spore:heart_kebab', 'spore:sausage', 'spore:fiber_stew', 'spore:eldritch_sushi', 'spore:amalgamated_roast', 'spore:fleshy_ribs', 'spore:fungal_burger', 'spore:fungal_sauce', 'spore:slice_of_heartpie', 'spore:organoid_soup', 'spore:tendon_gum', 'spore:biomass_bacon']
   FOOD_LIST.forEach(id => {
     event.add(id, '\u00a77You can eat this!')
+  events.add('create:crushing_wheel', 'When vertically placed Crushing Wheels are spinning at at least 32 RPM, Scampers will survive going through them, while most other unevolved Spore creatures cannot. If placed horizontally, you might need them to make them spin a lot slower to make sure these other unevolved Spore creatures still get killed by the wheels.')
   })})

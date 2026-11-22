@@ -23,7 +23,7 @@ ServerEvents.tick(event => {
 })
 
 ServerEvents.tick(event => {
-    if (event.server.tickCount % 12000 !== 0) return
+    if (event.server.tickCount % 3000 !== 1500) return
 
     const level =  event.server.overworld()
  
