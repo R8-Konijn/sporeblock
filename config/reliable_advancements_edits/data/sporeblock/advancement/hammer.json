@@ -1,6 +1,6 @@
 {
   "criteria": {
-    "0": {
+    "criterion": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
@@ -13,7 +13,7 @@
   },
   "requirements": [
     [
-      "0"
+      "criterion"
     ]
   ],
   "parent": "sporeblock:wood",

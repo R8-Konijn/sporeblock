@@ -2237,3 +2237,5 @@ config/jei/world/local/mf flat/lookupHistory.json
 /screenshots
 /crash-reports
 /simplebackups
+servers.dat
+servers.dat_old

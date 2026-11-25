@@ -26,7 +26,7 @@ ItemEvents.modifyTooltips(event => {
   event.add('minecraft:quartz', '\u00a77Obtained by washing Soul Sand.')
   event.add('minecraft:soul_sand', '\u00a77Obtain your first Soul Sand block by right clicking Sand with a Bone Block.')
   event.add('minecraft:soul_sand', '\u00a77There might be a more practical way to craft the following ones, though.')
-  event.add('spore:gas_mask', '\u00a77Protects against most Spore potion effects.')
+  event.add('spore:gas_mask', '\u00a77Protects against the Mycelium Infection and the Madness effects.')
   event.add('spore:reforged_biomass_t', '\u00a77Dropped by grounded Calamities at death (Click on the Dismembered Corpses left behind).')
   event.add('spore:reforged_biomass_w', '\u00a77Dropped by aquatic Calamities at death (Click on the Dismembered Corpses left behind).')
   event.add('spore:reforged_biomass_w', '\u00a77Aquatic Calamities currently cannot spawn and will be added in a future update.')

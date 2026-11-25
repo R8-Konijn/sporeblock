@@ -118,6 +118,7 @@
         "generatorgalore:potion_generator_64x", "generatorgalore:potion_generator", "generatorgalore:culinary_to_potion_upgrade", "generatorgalore:ender_generator_8x",
         "generatorgalore:ender_generator_64x", "generatorgalore:ender_generator", "generatorgalore:obsidian_to_ender_upgrade", "generatorgalore:culinary_to_honey_upgrade",
         "generatorgalore:honey_generator", "generatorgalore:honey_generator_64x", "generatorgalore:honey_generator_8x", "generatorgalore:gold_to_culinary_upgrade", "generatorgalore:culinary_generator",
-        "generatorgalore:culinary_generator_64x", "generatorgalore:copper_generator", "onlyhammersandexcavators:redstone_hammer", "onlyhammersandexcavators:redstone_excavator"]
+        "generatorgalore:culinary_generator_64x", "generatorgalore:copper_generator", "onlyhammersandexcavators:redstone_hammer", "onlyhammersandexcavators:redstone_excavator", "create_dragons_plus:blaze_upgrade_smithing_template",
+        "minecraft:fishing_rod", "minecraft:warped_fungus_on_a_stick", "minecraft:carrot_on_a_stick"]
     }
 ]

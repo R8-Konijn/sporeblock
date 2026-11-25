@@ -21,8 +21,29 @@ craftingTable.addShaped("minecraft/hopper", <item:minecraft:hopper>, [[<item:cre
 
 craftingTable.addShaped("basic_laser_turret", <item:creategbd:basic_laser_turret>, [[<tag:item:c:glass_blocks>, <tag:item:c:glass_blocks>, <tag:item:c:glass_blocks>], [<tag:item:c:glass_blocks>, <item:create:electron_tube> ,<tag:item:c:glass_blocks>], [<item:spore:armor_fragment>,<item:create:shaft>,<item:spore:armor_fragment>]]);
 
-craftingTable.addShaped("advanced_laser_turret", <item:creategbd:advanced_laser_turret>, [[<tag:item:c:glass_blocks>, <tag:item:c:glass_blocks>, <tag:item:c:glass_blocks>, <tag:item:c:glass_blocks>, <tag:item:c:glass_blocks>], [<tag:item:c:glass_blocks>, <item:create:electron_tube>, <item:create:electron_tube> , <item:create:electron_tube>, <tag:item:c:glass_blocks>], [<item:create:brass_ingot>, <item:spore:armor_fragment>,<item:create:shaft>,<item:spore:armor_fragment>, <item:create:brass_ingot>]]);
+<recipetype:create:mechanical_crafting>.addJsonRecipe("create/mechanical_crafting/advanced_laser_turret", {
+  type: "create:mechanical_crafting", 
+  accept_mirrored: false, 
+  category: "misc", 
+  key: {
+    G: {tag: "c:glass_blocks"},
+    E: {item: "create:electron_tube"},
+    B: {item: "create:brass_ingot"},
+    A: {item: "spore:armor_fragment"},
+    S: {item: "create:shaft"}
+    }, 
+  pattern: [
+    "GGGGG",
+    "GEEEG",
+    "BASAB"
+  ],
+  result: {
+    count: 1, 
+    id: "creategbd:advanced_laser_turret"},
+  show_notification: false}
+);
 
+//Timer
 craftingTable.addShaped("create/crafting/logistics/pulse_timer", <item:create:pulse_timer>, [[<item:spore:nerves>, <tag:item:c:plates/brass>, <item:minecraft:redstone_torch>], [<tag:item:c:stones>, <tag:item:c:stones>, <tag:item:c:stones>]]);
 
 //Cleanup

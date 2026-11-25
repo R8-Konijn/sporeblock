@@ -7,7 +7,7 @@ copyEntities = true
 #Clear the target area before placing the saved building.
 clearGenerationArea = true
 #Move each player to the saved spawn once when first joining that world.
-teleportPlayersOnFirstJoin = true
+teleportPlayersOnFirstJoin = false
 #Remove the spawn carpet after a successful save while keeping its position recorded.
 hideSpawnCarpetAfterSave = true
 #When true, the generated Starter Cabin can be broken by players and explosions.

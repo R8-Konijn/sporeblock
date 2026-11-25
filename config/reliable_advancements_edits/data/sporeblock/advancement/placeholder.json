@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ],
+  "display": {
+    "icon": {
+      "id": "spore:poisoning_lump"
+    },
+    "title": "New Advancement",
+    "description": "Description",
+    "frame": "task"
+  }
+}

@@ -131,5 +131,26 @@ craftingTable.addShaped("infested_spawner", <item:spore:overgrown_spawner>, [[<i
 //Dome
 <recipetype:create:mixing>.addJsonRecipe("spore_bile", {type: "create:mixing", results: [{id: "spore:bile", amount: 1000}], ingredients: [{item: "spore:gastric_biomass_block"}]});
 
-//Creative Motor
-craftingTable.addShaped("create/mechanical_crafting/creative_motor", <item:create:creative_motor> , [[<item:spore:sicken_biomass_block>, <item:spore:sicken_biomass_block>, <item:spore:sicken_biomass_block>, <item:spore:sicken_biomass_block>, <item:spore:sicken_biomass_block>], [<item:spore:gastric_biomass_block>, <item:spore:gastric_biomass_block>, <item:spore:gastric_biomass_block>, <item:spore:gastric_biomass_block>, <item:spore:gastric_biomass_block>], [<item:spore:calcified_biomass_block>,<item:spore:brain_remnants>,<item:create:brass_ingot>,<item:spore:brain_remnants>,<item:spore:calcified_biomass_block>], [<item:spore:calcified_biomass_block>,<tag:item:spore:amalgamated_biomass>,<item:create:brass_ingot>,<tag:item:spore:amalgamated_biomass>,<item:spore:calcified_biomass_block>], [<item:minecraft:air>,<item:minecraft:air>,<item:create:brass_ingot>,<item:minecraft:air>,<item:minecraft:air>]]);
+// Creative Motor
+<recipetype:create:mechanical_crafting>.addJsonRecipe("create/mechanical_crafting/creative_motor", {
+  type: "create:mechanical_crafting", 
+  accept_mirrored: false, 
+  category: "misc", 
+  key: {
+    S: {item: "spore:sicken_biomass_block"}, 
+    G: {item: "spore:gastric_biomass_block"},
+    C: {item: "spore:calcified_biomass_block"},
+    B: {item: "create:brass_ingot"},
+    R: {item: "spore:brain_remnants"},
+    X: {tag: "spore:amalgamated_biomass"}}, 
+  pattern: [
+    "SSSSS",
+    "GGGGG",
+    "CRBRC",
+    "CXBXC",
+    "  B  "],
+  result: {
+    count: 1, 
+    id: "create:creative_motor"},
+  show_notification: false}
+);
