@@ -18,8 +18,7 @@
         "spore:documents", "minecraft:oak_slab", "minecraft:spruce_slab", "minecraft:birch_slab", "minecraft:jungle_slab", "minecraft:acacia_slab",
         "minecraft:dark_oak_slab", "minecraft:mangrove_slab", "minecraft:cherry_slab", "minecraft:bamboo_slab","minecraft:bamboo_mosaic_slab", "minecraft:crimson_slab",
         "minecraft:warped_slab", "spore:zoaholic", "spore:pci", "simply_traps:circular_barbed_wire_ivy", "simply_traps:grass_trap",
-        "constructionwand:core_angel","spore:bucket_of_bile", "create:honey_bucket",
-        "minecraft:enchanted_book", "minecraft:enchanting_table", "crafting_on_a_stick:anvil", "crafting_on_a_stick:chipped_anvil", "crafting_on_a_stick:damaged_anvil",
+        "constructionwand:core_angel","spore:bucket_of_bile", "create:honey_bucket", "minecraft:enchanting_table", "crafting_on_a_stick:anvil", "crafting_on_a_stick:chipped_anvil", "crafting_on_a_stick:damaged_anvil",
         "minecraft:coal_ore", "minecraft:deepslate_coal_ore", "minecraft:iron_ore", "minecraft:deepslate_iron_ore", "minecraft:copper_ore",
         "minecraft:deepslate_copper_ore", "minecraft:gold_ore", "minecraft:deepslate_gold_ore", "minecraft:redstone_ore", "minecraft:deepslate_redstone_ore",
         "minecraft:emerald_ore", "minecraft:deepslate_emerald_ore", "minecraft:lapis_ore", "minecraft:deepslate_lapis_ore",
@@ -119,6 +118,9 @@
         "generatorgalore:ender_generator_64x", "generatorgalore:ender_generator", "generatorgalore:obsidian_to_ender_upgrade", "generatorgalore:culinary_to_honey_upgrade",
         "generatorgalore:honey_generator", "generatorgalore:honey_generator_64x", "generatorgalore:honey_generator_8x", "generatorgalore:gold_to_culinary_upgrade", "generatorgalore:culinary_generator",
         "generatorgalore:culinary_generator_64x", "generatorgalore:copper_generator", "onlyhammersandexcavators:redstone_hammer", "onlyhammersandexcavators:redstone_excavator", "create_dragons_plus:blaze_upgrade_smithing_template",
-        "minecraft:fishing_rod", "minecraft:warped_fungus_on_a_stick", "minecraft:carrot_on_a_stick"]
+        "minecraft:fishing_rod", "minecraft:warped_fungus_on_a_stick", "minecraft:carrot_on_a_stick", "minecraft:infested_stone", "minecraft:infested_cobblestone", "minecraft:infested_stone_bricks",
+        "minecraft:infested_cracked_stone_bricks", "minecraft:infested_chiseled_stone_bricks", "minecraft:netherite_upgrade_smithing_template", "ironjetpacks:cell",
+        "ironjetpacks:thruster", "ironjetpacks:capacitor", "ironjetpacks:ultimate_coil", "ironjetpacks:elite_coil", "ironjetpacks:advanced_coil", "ironjetpacks:basic_coil", "ironjetpacks:strap",
+        "minecraft:respawn_anchor"]
     }
 ]

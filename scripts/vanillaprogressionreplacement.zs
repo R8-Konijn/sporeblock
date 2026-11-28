@@ -10,6 +10,7 @@ import crafttweaker.api.recipe.replacement.type.ModsFilteringRule;
 craftingTable.addShaped("rotten_logs", <item:spore:rotten_log>, [[<item:spore:biomass>,<item:spore:biomass>], [<item:spore:biomass>,<item:spore:biomass>]]);
 
 <tag:item:minecraft:planks>.add(<item:spore:rotten_planks>);
+<tag:block:minecraft:planks>.add(<block:spore:rotten_planks>);
 <tag:item:create:pulpifiable>.add(<item:minecraft:stick>);
 craftingTable.addShaped("rotten_planks", <item:spore:rotten_planks>*4, [[<item:spore:rotten_log>]]);
 
@@ -154,3 +155,11 @@ craftingTable.addShaped("infested_spawner", <item:spore:overgrown_spawner>, [[<i
     id: "create:creative_motor"},
   show_notification: false}
 );
+
+//Infested Obsidian & Crying Obsidian
+<recipetype:create:crushing>.removeByName("create:crushing/obsidian");
+<recipetype:create:crushing>.addJsonRecipe("create/crushing/obsidian_new", {type: "create:crushing", processing_time: 100, results: [{id: "minecraft:obsidian", count: 1}], ingredients: [{item: "minecraft:obsidian"}]});
+<recipetype:create:crushing>.addJsonRecipe("create/crushing/inf_obsidian", {type: "create:crushing", processing_time: 100, results: [{id: "create:powdered_obsidian", count: 1}, {id: "minecraft:gold_nugget", count: 1, chance: 0.25}, {id: "spore:biomass", count: 1, chance: 0.05}], ingredients: [{item: "kubejs:infested_obsidian"}]});
+
+<recipetype:create:haunting>.removeByName("create_netherless:crying_obsidian_from_haunting");
+<recipetype:create:mixing>.addJsonRecipe("new_crying_obsidian", {type: "create:mixing", results: [{id: "minecraft:crying_obsidian", count: 1}, {id: "spore:reforged_biomass_w", chance: 0.995}], ingredients: [{item: "spore:reforged_biomass_w"}, {item: "create:powdered_obsidian"}, {item: "create:powdered_obsidian"}, {item: "create:powdered_obsidian"}, {item: "create:powdered_obsidian"}, {item: "create_enchantment_industry:super_experience_nugget"}, {item: "kubejs:fungal_scales"},{item: "kubejs:fungal_scales"}]});

@@ -745,7 +745,7 @@
 		#Default true
 		"Should the hivemind build a wall of flesh around itself?" = true
 		#Default true
-		"Should the hivemind spread madness?" = true
+		"Should the hivemind spread madness?" = false
 		#Default 3.0
 		# Default: 3.0
 		# Range: 0.1 ~ 1.7976931348623157E308

@@ -9,15 +9,15 @@
       "0"
     ]
   ],
+  "parent": "sporeblock:large_waterwheel",
   "display": {
     "icon": {
       "id": "create:super_glue"
     },
-    "title": "I found a glue!",
+    "title": "I Found A Glue!",
     "description": "Use a Super Glue to, well, glue blocks together",
     "frame": "task"
   },
-  "parent": "sporeblock:large_waterwheel",
   "parents": [
     "sporeblock:large_waterwheel"
   ]

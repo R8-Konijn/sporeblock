@@ -16,16 +16,16 @@
       "0"
     ]
   ],
-  "parent": "sporeblock:mining_gadget",
+  "parent": "sporeblock:crusher",
   "display": {
     "icon": {
       "id": "generatorgalore:redstone_generator"
     },
     "title": "Japan Is Turning Redstone Into Electricity",
-    "description": "Craft an Energy Generator to recharge your Mining Gadget with Redstone Dust",
+    "description": "Craft an Energy Generator to convert Redstone into energy for various gadgets. You probably will need to automate Redstone for this!",
     "frame": "task"
   },
   "parents": [
-    "sporeblock:mining_gadget"
+    "sporeblock:crusher"
   ]
 }

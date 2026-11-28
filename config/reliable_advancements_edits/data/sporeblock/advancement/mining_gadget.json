@@ -16,16 +16,16 @@
       "0"
     ]
   ],
-  "parent": "sporeblock:crusher",
+  "parent": "sporeblock:energy_generator",
   "display": {
     "icon": {
       "id": "mininggadgets:mininggadget_simple"
     },
     "title": "Tired Of Hammers?",
-    "description": "Craft a Mining Gadget. Can be way more powerful and versatile than Hammers, but will require an automated source of Redstone to charge and upgrade it!",
+    "description": "Craft a Mining Gadget. Can be way more powerful and versatile than Hammers, once upgraded!",
     "frame": "task"
   },
   "parents": [
-    "sporeblock:crusher"
+    "sporeblock:energy_generator"
   ]
 }

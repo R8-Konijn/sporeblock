@@ -1,0 +1,29 @@
+filename = 'kubejsstudio-neoforge-1.21.1-1.4.0.jar'
+name = 'KubeJS Studio'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4.0+neoforge-1.21.1'
+
+[download]
+hash = '36e8016f628c8eb7dac252cf188e4476bd39548a032f4e04a057cf98210f439787d2305aac478efb0800ccd43195248bd300ac9f161f8383c1c4a12ffe5c4f61'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Hg4Bm0qD/versions/LYjqB2c4/kubejsstudio-neoforge-1.21.1-1.4.0.jar'
+
+[update.modrinth]
+mod-id = 'Hg4Bm0qD'
+version = 'LYjqB2c4'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'umyGl7zF'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'

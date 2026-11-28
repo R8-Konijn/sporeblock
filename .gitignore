@@ -2239,3 +2239,11 @@ config/jei/world/local/mf flat/lookupHistory.json
 /simplebackups
 servers.dat
 servers.dat_old
+config/kubejsstudio.json
+*.2
+*.1
+/config/jei/world
+/config/kubejsstudio
+/config
+/kubejsstudio
+mods/kubejsstudio-neoforge-1.21.1-1.4.0.jar

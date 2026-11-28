@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "onlyhammersandexcavators:stone_hammer"
+            "items": "#sporeblock:bonk_achievement"
           }
         ]
       }

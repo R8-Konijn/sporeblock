@@ -1,3 +1,6 @@
+//Woodcutting
+<recipetype:create:cutting>.addJsonRecipe("create/cutting/decayed_log", {type: "create:cutting", processing_time: 50, results: [{id: "kubejs:stripped_rotten_log"}], ingredients: [{item: "spore:rotten_log"}]});
+
 //Wrench
 craftingTable.remove(<item:create:wrench>);
 craftingTable.addShaped("create/wrench", <item:create:wrench>, [[<tag:item:c:plates/copper>, <tag:item:c:plates/copper>], [<tag:item:c:plates/copper>, <item:create:cogwheel>], [<item:minecraft:air>, <tag:item:c:rods/wooden>]]);
@@ -42,6 +45,8 @@ craftingTable.addShaped("basic_laser_turret", <item:creategbd:basic_laser_turret
     id: "creategbd:advanced_laser_turret"},
   show_notification: false}
 );
+
+<recipetype:create:crushing>.addJsonRecipe("create/crushing/basic_laser_recycling", {type: "create:crushing", processing_time: 200, results: [{id: "spore:armor_fragment", count: 1},{id: "spore:armor_fragment", count: 1, chance: 0.5},{id: "create:electron_tube", count: 1, chance: 0.5}, {id: "create:shaft", count: 1, chance: 0.4}], ingredients: [{item: "creategbd:basic_laser_turret"}]});
 
 //Timer
 craftingTable.addShaped("create/crafting/logistics/pulse_timer", <item:create:pulse_timer>, [[<item:spore:nerves>, <tag:item:c:plates/brass>, <item:minecraft:redstone_torch>], [<tag:item:c:stones>, <tag:item:c:stones>, <tag:item:c:stones>]]);

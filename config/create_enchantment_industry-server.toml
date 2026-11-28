@@ -9,7 +9,7 @@
 	#Scale for experience dropped from Deployer-killed entities.
 	# Default: 1.0
 	# Range: 0.0 ~ 1.0
-	deployerKillXpScale = 1.0
+	deployerKillXpScale = 0.3
 	#.
 	#Whether Deployer-mined blocks should drop experience.
 	deployerMineDropXp = true
@@ -171,12 +171,12 @@
 		#Chance per curse roll for blocked-lightning Super Enchanting to add an applicable curse to the result
 		# Default: 0.5
 		# Range: 0.0 ~ 1.0
-		blazeEnchanterBlockedLightningCurseChance = 0.5
+		blazeEnchanterBlockedLightningCurseChance = 0
 		#.
 		#Maximum curse rolls for blocked-lightning Super Enchanting
 		# Default: 1
 		# Range: 0 ~ 16
-		blazeEnchanterBlockedLightningCurseCount = 1
+		blazeEnchanterBlockedLightningCurseCount = 0
 		#.
 		#Maximum curse level blocked-lightning Super Enchanting can add
 		# Default: 1

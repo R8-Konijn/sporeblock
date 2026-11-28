@@ -1552,16 +1552,20 @@
           15
         ],
         "sporeblock:mining_gadget": [
-          61,
-          160
+          98,
+          129
         ],
         "sporeblock:energy_generator": [
-          93,
+          65,
           160
         ],
         "sporeblock:modification_table": [
-          93,
-          134
+          131,
+          129
+        ],
+        "sporeblock:jetpack": [
+          98,
+          160
         ]
       }
     },
@@ -3064,6 +3068,222 @@
       "title": "{\"translate\":\"advancements.story.enchant_item.title\"}",
       "icon": "minecraft:enchanted_book"
     },
+    "sporeblock:waterwheel": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "sporeblock:start",
+      "title": "\"Water wheels.... with no water?\"",
+      "icon": "create:water_wheel"
+    },
+    "sporeblock:human_remains": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "sporeblock:start",
+      "title": "\"More Recycling\"",
+      "icon": "spore:remains"
+    },
+    "sporeblock:frozen_decayed_biomass": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "sporeblock:start",
+      "title": "\"You\u0027re So Cool\"",
+      "icon": "spore:frozen_decayed_biomass"
+    },
+    "sporeblock:obsidian_hammer": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "sporeblock:start",
+      "title": "\"Solid Bonk\"",
+      "icon": "onlyhammersandexcavators:obsidian_hammer"
+    },
+    "sporeblock:emerald_hammer": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "sporeblock:start",
+      "title": "\"Elite Bonk\"",
+      "icon": "onlyhammersandexcavators:emerald_hammer"
+    },
+    "sporeblock:core_destruction": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "sporeblock:start",
+      "title": "\"Cooler Hammer\"",
+      "icon": "constructionwand:core_destruction"
+    },
+    "create_enchantment_industry:root": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.root\"}",
+      "icon": "create_enchantment_industry:experience_bucket"
+    },
+    "create_enchantment_industry:experienced_engineer": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.experienced_engineer\"}",
+      "icon": "create:experience_nugget"
+    },
+    "create_enchantment_industry:born_talent_of_fire": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.born_talent_of_fire\"}",
+      "icon": "create_enchantment_industry:blaze_forger"
+    },
+    "create_enchantment_industry:spirit_taking": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.spirit_taking\"}",
+      "icon": "create:experience_nugget"
+    },
+    "create_enchantment_industry:blaze_enchantery": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.blaze_enchantery\"}",
+      "icon": "create_enchantment_industry:blaze_enchanter"
+    },
+    "create_enchantment_industry:gone_with_the_foil": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.gone_with_the_foil\"}",
+      "icon": "create_enchantment_industry:mechanical_grindstone"
+    },
+    "create_enchantment_industry:spiritual_return": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.spiritual_return\"}",
+      "icon": "create:experience_nugget"
+    },
+    "create_enchantment_industry:blazing_enchantment": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.blazing_enchantment\"}",
+      "icon": "minecraft:golden_helmet"
+    },
+    "create_enchantment_industry:copiable_masterpiece": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.copiable_masterpiece\"}",
+      "icon": "minecraft:written_book"
+    },
+    "create_enchantment_industry:a_shower_experience": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.a_shower_experience\"}",
+      "icon": "create:experience_nugget"
+    },
+    "create_enchantment_industry:lumen_nexus": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.lumen_nexus\"}",
+      "icon": "create_enchantment_industry:experience_lantern"
+    },
+    "create_enchantment_industry:grind_to_polish": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.grind_to_polish\"}",
+      "icon": "create:sand_paper"
+    },
+    "create_enchantment_industry:blazing_fusion": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.blazing_fusion\"}",
+      "icon": "minecraft:golden_sword"
+    },
+    "create_enchantment_industry:lightning_catalysis": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.lightning_catalysis\"}",
+      "icon": "create_enchantment_industry:blaze_forger"
+    },
+    "create_enchantment_industry:experienced_recycler": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.experienced_recycler\"}",
+      "icon": "create_enchantment_industry:grindstone_drain"
+    },
+    "create_enchantment_industry:sigil_forging": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.sigil_forging\"}",
+      "icon": "create_enchantment_industry:enchanting_template"
+    },
+    "create_enchantment_industry:copiable_mystery": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.copiable_mystery\"}",
+      "icon": "minecraft:enchanted_book"
+    },
+    "create_enchantment_industry:thousand_runes": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.thousand_runes\"}",
+      "icon": "create_enchantment_industry:blaze_enchanter"
+    },
+    "create_enchantment_industry:probability_spike": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.probability_spike\"}",
+      "icon": "minecraft:diamond"
+    },
+    "create_enchantment_industry:transcendent_overclock": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.transcendent_overclock\"}",
+      "icon": "minecraft:emerald"
+    },
+    "create_enchantment_industry:sigil_casting": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.sigil_casting\"}",
+      "icon": "create_enchantment_industry:enchanting_template"
+    },
+    "create_enchantment_industry:osha_violation": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.osha_violation\"}",
+      "icon": "minecraft:barrier"
+    },
+    "create_enchantment_industry:magic_unbinding": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.magic_unbinding\"}",
+      "icon": "create_enchantment_industry:enchanting_template"
+    },
+    "create_enchantment_industry:blazing_centurion": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.blazing_centurion\"}",
+      "icon": "create_enchantment_industry:blaze_forger"
+    },
+    "create_enchantment_industry:brand_registry": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.brand_registry\"}",
+      "icon": "minecraft:name_tag"
+    },
+    "create_enchantment_industry:great_publisher": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.great_publisher\"}",
+      "icon": "create_enchantment_industry:printer"
+    },
+    "create_enchantment_industry:supply_chain_refactor": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.supply_chain_refactor\"}",
+      "icon": "create:cardboard_package_12x12"
+    },
+    "create_enchantment_industry:paradox_fusion": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.paradox_fusion\"}",
+      "icon": "minecraft:redstone"
+    },
+    "create_enchantment_industry:omni_enchanter": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.omni_enchanter\"}",
+      "icon": "minecraft:nether_star"
+    },
+    "create_enchantment_industry:assembly_aesthetics": {
+      "owner": "create_enchantment_industry:root",
+      "tab": "create_enchantment_industry:root",
+      "title": "{\"translate\":\"advancement.create_enchantment_industry.assembly_aesthetics\"}",
+      "icon": "create_dragons_plus:rare_marble_gate_package"
+    },
     "spore:spore": {
       "owner": "spore:spore",
       "tab": "spore:spore",
@@ -3645,222 +3865,6 @@
       "tab": "spore:spore",
       "title": "{\"translate\":\"advancement.spore.stahl.title\"}",
       "icon": "spore:stahl_spawnegg"
-    },
-    "sporeblock:waterwheel": {
-      "owner": "reliable_advancements:standalone",
-      "tab": "sporeblock:start",
-      "title": "\"Water wheels.... with no water?\"",
-      "icon": "create:water_wheel"
-    },
-    "sporeblock:human_remains": {
-      "owner": "reliable_advancements:standalone",
-      "tab": "sporeblock:start",
-      "title": "\"More Recycling\"",
-      "icon": "spore:remains"
-    },
-    "sporeblock:frozen_decayed_biomass": {
-      "owner": "reliable_advancements:standalone",
-      "tab": "sporeblock:start",
-      "title": "\"You\u0027re So Cool\"",
-      "icon": "spore:frozen_decayed_biomass"
-    },
-    "sporeblock:obsidian_hammer": {
-      "owner": "reliable_advancements:standalone",
-      "tab": "sporeblock:start",
-      "title": "\"Solid Bonk\"",
-      "icon": "onlyhammersandexcavators:obsidian_hammer"
-    },
-    "sporeblock:emerald_hammer": {
-      "owner": "reliable_advancements:standalone",
-      "tab": "sporeblock:start",
-      "title": "\"Elite Bonk\"",
-      "icon": "onlyhammersandexcavators:emerald_hammer"
-    },
-    "sporeblock:core_destruction": {
-      "owner": "reliable_advancements:standalone",
-      "tab": "sporeblock:start",
-      "title": "\"Cooler Hammer\"",
-      "icon": "constructionwand:core_destruction"
-    },
-    "create_enchantment_industry:root": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.root\"}",
-      "icon": "create_enchantment_industry:experience_bucket"
-    },
-    "create_enchantment_industry:experienced_engineer": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.experienced_engineer\"}",
-      "icon": "create:experience_nugget"
-    },
-    "create_enchantment_industry:born_talent_of_fire": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.born_talent_of_fire\"}",
-      "icon": "create_enchantment_industry:blaze_forger"
-    },
-    "create_enchantment_industry:spirit_taking": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.spirit_taking\"}",
-      "icon": "create:experience_nugget"
-    },
-    "create_enchantment_industry:blaze_enchantery": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.blaze_enchantery\"}",
-      "icon": "create_enchantment_industry:blaze_enchanter"
-    },
-    "create_enchantment_industry:gone_with_the_foil": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.gone_with_the_foil\"}",
-      "icon": "create_enchantment_industry:mechanical_grindstone"
-    },
-    "create_enchantment_industry:spiritual_return": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.spiritual_return\"}",
-      "icon": "create:experience_nugget"
-    },
-    "create_enchantment_industry:blazing_enchantment": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.blazing_enchantment\"}",
-      "icon": "minecraft:golden_helmet"
-    },
-    "create_enchantment_industry:copiable_masterpiece": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.copiable_masterpiece\"}",
-      "icon": "minecraft:written_book"
-    },
-    "create_enchantment_industry:a_shower_experience": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.a_shower_experience\"}",
-      "icon": "create:experience_nugget"
-    },
-    "create_enchantment_industry:lumen_nexus": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.lumen_nexus\"}",
-      "icon": "create_enchantment_industry:experience_lantern"
-    },
-    "create_enchantment_industry:grind_to_polish": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.grind_to_polish\"}",
-      "icon": "create:sand_paper"
-    },
-    "create_enchantment_industry:blazing_fusion": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.blazing_fusion\"}",
-      "icon": "minecraft:golden_sword"
-    },
-    "create_enchantment_industry:lightning_catalysis": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.lightning_catalysis\"}",
-      "icon": "create_enchantment_industry:blaze_forger"
-    },
-    "create_enchantment_industry:experienced_recycler": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.experienced_recycler\"}",
-      "icon": "create_enchantment_industry:grindstone_drain"
-    },
-    "create_enchantment_industry:sigil_forging": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.sigil_forging\"}",
-      "icon": "create_enchantment_industry:enchanting_template"
-    },
-    "create_enchantment_industry:copiable_mystery": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.copiable_mystery\"}",
-      "icon": "minecraft:enchanted_book"
-    },
-    "create_enchantment_industry:thousand_runes": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.thousand_runes\"}",
-      "icon": "create_enchantment_industry:blaze_enchanter"
-    },
-    "create_enchantment_industry:probability_spike": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.probability_spike\"}",
-      "icon": "minecraft:diamond"
-    },
-    "create_enchantment_industry:transcendent_overclock": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.transcendent_overclock\"}",
-      "icon": "minecraft:emerald"
-    },
-    "create_enchantment_industry:sigil_casting": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.sigil_casting\"}",
-      "icon": "create_enchantment_industry:enchanting_template"
-    },
-    "create_enchantment_industry:osha_violation": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.osha_violation\"}",
-      "icon": "minecraft:barrier"
-    },
-    "create_enchantment_industry:magic_unbinding": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.magic_unbinding\"}",
-      "icon": "create_enchantment_industry:enchanting_template"
-    },
-    "create_enchantment_industry:blazing_centurion": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.blazing_centurion\"}",
-      "icon": "create_enchantment_industry:blaze_forger"
-    },
-    "create_enchantment_industry:brand_registry": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.brand_registry\"}",
-      "icon": "minecraft:name_tag"
-    },
-    "create_enchantment_industry:great_publisher": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.great_publisher\"}",
-      "icon": "create_enchantment_industry:printer"
-    },
-    "create_enchantment_industry:supply_chain_refactor": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.supply_chain_refactor\"}",
-      "icon": "create:cardboard_package_12x12"
-    },
-    "create_enchantment_industry:paradox_fusion": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.paradox_fusion\"}",
-      "icon": "minecraft:redstone"
-    },
-    "create_enchantment_industry:omni_enchanter": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.omni_enchanter\"}",
-      "icon": "minecraft:nether_star"
-    },
-    "create_enchantment_industry:assembly_aesthetics": {
-      "owner": "create_enchantment_industry:root",
-      "tab": "create_enchantment_industry:root",
-      "title": "{\"translate\":\"advancement.create_enchantment_industry.assembly_aesthetics\"}",
-      "icon": "create_dragons_plus:rare_marble_gate_package"
     }
   },
   "derived_presentation": {

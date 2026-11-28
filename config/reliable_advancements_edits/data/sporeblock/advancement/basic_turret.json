@@ -5,7 +5,7 @@
       "conditions": {
         "items": [
           {
-            "items": "creategbd:basic_laser_turret"
+            "items": "#sporeblock:ads_achievement"
           }
         ]
       }

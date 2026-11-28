@@ -11,10 +11,12 @@
   ],
   "display": {
     "icon": {
-      "id": "spore:poisoning_lump"
+      "id": "kubejs:fungal_scales"
     },
     "title": "New Advancement",
     "description": "Description",
-    "frame": "task"
-  }
+    "frame": "task",
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "reliable_advancements:tab_member": true
 }

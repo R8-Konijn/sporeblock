@@ -6,7 +6,8 @@
     "title": "Lmfao",
     "description": "Obtain a very useful item.",
     "frame": "challenge",
-    "hidden": true
+    "hidden": true,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
   },
   "criteria": {
     "0": {
@@ -24,5 +25,6 @@
     [
       "0"
     ]
-  ]
+  ],
+  "reliable_advancements:tab_member": true
 }

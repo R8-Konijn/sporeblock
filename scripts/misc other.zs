@@ -4,6 +4,14 @@ import crafttweaker.api.tag.type.KnownTag;
 import crafttweaker.api.item.ItemDefinition;
 import crafttweaker.api.recipe.replacement.type.ModsFilteringRule;
 
+//Jetpacks
+craftingTable.remove(<item:ironjetpacks:jetpack>);
+craftingTable.addShaped("iron_jetpack", <item:ironjetpacks:jetpack>.withJsonComponent(<componenttype:ironjetpacks:jetpack_id>, "ironjetpacks:iron"), [[<item:minecraft:iron_ingot>, <item:minecraft:gold_ingot>, <item:minecraft:iron_ingot>],[<item:minecraft:iron_ingot>, <item:create:electron_tube>, <item:minecraft:iron_ingot>],[<item:minecraft:iron_ingot>, <item:create_enchantment_industry:super_experience_nugget>, <item:minecraft:iron_ingot>]]);
+craftingTable.addShaped("emerald_jetpack", <item:ironjetpacks:jetpack>.withJsonComponent(<componenttype:ironjetpacks:jetpack_id>, "ironjetpacks:emerald"), [[<item:minecraft:emerald>, <item:minecraft:gold_ingot>, <item:minecraft:emerald>],[<item:minecraft:emerald>, <item:create:electron_tube>, <item:minecraft:emerald>],[<item:minecraft:emerald_block>, <item:create_enchantment_industry:super_experience_nugget>, <item:minecraft:emerald_block>]]);
+
+
+
+//Traps and stuff
 <tag:item:sporeblock:traps>.add(<item:simply_traps:stake_wall>);
 <tag:item:sporeblock:traps>.add(<item:simply_traps:stake>);
 <tag:item:sporeblock:traps>.add(<item:simply_traps:spike_trap>);
@@ -21,8 +29,8 @@ craftingTable.addShaped("book", <item:patchouli:guide_book>.withJsonComponent(<c
 craftingTable.remove(<item:minecraft:dried_kelp>);
 craftingTable.remove(<item:minecraft:dried_kelp_block>);
 
-Replacer.create().replace<IIngredient>(<recipecomponent:crafttweaker:input/ingredients>,<item:minecraft:dried_kelp>,<item:minecraft:paper>).execute();
-Replacer.create().replace<IIngredient>(<recipecomponent:crafttweaker:input/ingredients>,<item:minecraft:dried_kelp_block>,<item:minecraft:paper>).execute();
+Replacer.create().replace<IIngredient>(<recipecomponent:crafttweaker:input/ingredients>,<item:minecraft:dried_kelp>,<item:minecraft:paper>).filter(ModsFilteringRule.of(["create"])).execute();
+Replacer.create().replace<IIngredient>(<recipecomponent:crafttweaker:input/ingredients>,<item:minecraft:dried_kelp_block>,<item:minecraft:paper>).filter(ModsFilteringRule.of(["create"])).execute();
 
 craftingTable.remove(<item:tiab:time_in_a_bottle>);
 craftingTable.addShapeless("tiab", <item:tiab:time_in_a_bottle>, [<item:minecraft:glass_bottle>]);
@@ -56,3 +64,10 @@ furnace.removeByName("create:smelting/glass_from_vertical_framed_glass");
 //Lighter
 craftingTable.remove(<item:minecraft:flint_and_steel>);
 craftingTable.addShapeless("lighter", <item:minecraft:flint_and_steel>, [<item:create:zinc_nugget>, <item:minecraft:flint>]);
+
+//Advancement tags
+<tag:item:sporeblock:bonk_achievement>.add(<item:onlyhammersandexcavators:stone_hammer>);
+<tag:item:sporeblock:bonk_achievement>.add(<item:onlyhammersandexcavators:iron_hammer>);
+
+<tag:item:sporeblock:ads_achievement>.add(<item:creategbd:basic_laser_turret>);
+<tag:item:sporeblock:ads_achievement>.add(<item:creategbd:advanced_laser_turret>);

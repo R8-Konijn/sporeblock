@@ -10,11 +10,8 @@ ServerEvents.tick(event => {
         if (!entity.nbt?.contains("max_age")) continue
         if (entity.nbt.getInt("age") !== 4) continue
 
-        let pos = entity.blockPosition()
-        let block = level.getBlock(pos)
-
         let spawnedId
-        if (block.getId() === "minecraft:water") {
+        if (entity.isUnderWater()) {
             spawnedId = "spore:inf_drowned"
         } else {
             spawnedId = moblist[Math.floor(Math.random() * moblist.length)]

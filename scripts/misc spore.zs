@@ -1,10 +1,11 @@
 import crafttweaker.api.ingredient.IIngredient;
 import crafttweaker.api.recipe.replacement.Replacer;
+import crafttweaker.api.recipe.replacement.type.ModsFilteringRule;
 
 craftingTable.addShaped("tendons_to_string", <item:minecraft:string>, [[<item:spore:tendons>]]);
 
 craftingTable.remove(<item:spore:compound_plate>);
-Replacer.create().replace<IIngredient>(<recipecomponent:crafttweaker:input/ingredients>,<item:spore:compound_plate>,<item:create:iron_sheet>).execute();
+Replacer.create().replace<IIngredient>(<recipecomponent:crafttweaker:input/ingredients>,<item:spore:compound_plate>,<item:create:iron_sheet>).filter(ModsFilteringRule.of(["spore"])).execute();
 
 //Stairs
 craftingTable.addShaped("decayed_stairs", <item:spore:rotten_stair>*4, [[<item:spore:rotten_planks>, <item:minecraft:air>, <item:minecraft:air>], [<item:spore:rotten_planks>, <item:spore:rotten_planks>, <item:minecraft:air>],

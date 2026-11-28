@@ -26,7 +26,7 @@ ItemEvents.modifyTooltips(event => {
   event.add('minecraft:quartz', '\u00a77Obtained by washing Soul Sand.')
   event.add('minecraft:soul_sand', '\u00a77Obtain your first Soul Sand block by right clicking Sand with a Bone Block.')
   event.add('minecraft:soul_sand', '\u00a77There might be a more practical way to craft the following ones, though.')
-  event.add('spore:gas_mask', '\u00a77Protects against the Mycelium Infection and the Madness effects.')
+  event.add('spore:gas_mask', '\u00a77Protects against Spore effects spread by air.')
   event.add('spore:reforged_biomass_t', '\u00a77Dropped by grounded Calamities at death (Click on the Dismembered Corpses left behind).')
   event.add('spore:reforged_biomass_w', '\u00a77Dropped by aquatic Calamities at death (Click on the Dismembered Corpses left behind).')
   event.add('spore:reforged_biomass_w', '\u00a77Aquatic Calamities currently cannot spawn and will be added in a future update.')
@@ -49,4 +49,10 @@ ItemEvents.modifyTooltips(event => {
   FOOD_LIST.forEach(id => {
     event.add(id, '\u00a77You can eat this!')})
   event.add('create:crushing_wheel', '\u00a77When vertically placed, Crushing Wheels are spinning at at least 32 RPM, Scampers will survive going through them, while most other unevolved Spore creatures cannot. If placed horizontally, you might need them to make them spin a lot slower to make sure these other unevolved Spore creatures still get killed by the wheels.')
+  event.add('minecraft:obsidian', '\u00a77Once infested, they can easily be broken by Spore creatures. Use Laboratory Blocks (cheaper for the same resistance against Spore creatures, albeit also vulnerable to the infestation) or Crying Obsidian (uninfestable) for protection instead.')
+  event.add('kubejs:infested_obsidian', '\u00a77Much more fragile than Obsidian. Can be moved around by Pistons and Mechanical Pistons.')
+  event.add('kubejs:fungal_scales', "\u00a77Dropped by Aquatic Spore Creatures. Evolved Aquatic creatures drop larger quantities.")
+  event.add('create:powdered_obsidian', '\u00a77Infest Obsidian to soften it and be able to crush it into Powdered Obsidian.'),
+  event.add('create_enchantment_industry:super_experience_nugget', '\u00a77Dropped by Hyper-Evolved Spore creatures.')
+  event.add('minecraft:crying_obsidian', '\u00a77Cannot be infested or broken by Spore creatures in a huge majority of circumstances. The ultimate defense block against Spore.')
 })
