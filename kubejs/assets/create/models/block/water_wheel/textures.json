@@ -1,0 +1,13 @@
+{
+	"parent": "create:block/large_wheels",
+	"ambientocclusion": false,
+	"textures": {
+		"axis": "create:block/axis",
+		"gearbox": "spore:block/rotten_plank1",
+		"axis_top": "create:block/axis_top",
+		"metal": "create:block/waterwheel_metal",
+		"log": "spore:block/rotten_wood",
+		"planks": "spore:block/rotten_plank1",
+		"particle": "#planks"
+	}
+}

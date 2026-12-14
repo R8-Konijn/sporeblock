@@ -1,6 +1,6 @@
 {
     "name": "The Infection",
-    "description": "Learn how the infection works. You should read about the Mound first!",
+    "description": "Learn how the infection works. You should read about the Mound first! Note that you will not be able to prevent the block infestation at first, the Mound does have a maximum radius of infestation that depends on its stage.",
     "icon": "spore:mound_spawnegg",
     "sortnum": 1
 }

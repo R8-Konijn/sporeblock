@@ -1,0 +1,20 @@
+{
+    "name": "Some tips for the early game",
+    "icon": "spore:bloomfung2",
+    "category": "patchouli:introduction",
+    "priority": true,
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "-Your progression will mostly be about two things: containing the Spore infestation and working toward unlocking and automating new resources. The advancements will be your guide for unlocking all the tools and resources this modpack has to offer. However, the automation and not-dying parts of the gameplay are left for your to figure out. You could start by trying to get some stone tools!"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "-The role of the Manual of Funky Biology is to be a wiki: you don't have to read all of it in one go, but whenever you're looking for some kind of information on the Spore infestation the Manual is the place for it.$(br)"
+        },
+        {
+            "type": "patchouli:text",
+            "text": "-Note that this pack can be a bit tough to get into if you never played Create before. The core idea of this mod is not that complicated however: all Create machines work thanks to rotational power, and you can rely on the combination of a crank and a cog early game to make most of them work. Means to get automated rotation come a bit later. Consider giving a look at the Ponder Index, available in the pause menu!"
+        }
+    ]
+}

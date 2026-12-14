@@ -22,7 +22,7 @@
       "id": "minecraft:campfire"
     },
     "title": "A Cozy Place",
-    "description": "Craft a campfire. Lighting it up with a Lighter will set your spawnpoint!",
+    "description": "Craft a campfire. Light it up to set a new spawnpoint!",
     "frame": "task"
   },
   "parents": [

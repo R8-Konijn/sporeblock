@@ -11,14 +11,13 @@ craftingTable.addShaped("create/goggles", <item:create:goggles>, [[<item:minecra
 
 //Chute
 craftingTable.remove(<item:create:chute>);
-craftingTable.addShaped("create/chute", <item:create:chute>, [[<item:create:andesite_alloy>, <item:minecraft:air>, <item:create:andesite_alloy>],[<item:create:andesite_alloy>, <item:minecraft:air>, <item:create:andesite_alloy>]]);
+craftingTable.addShaped("create/chute", <item:create:chute>*3, [[<item:create:andesite_alloy>, <item:minecraft:air>, <item:create:andesite_alloy>],[<item:create:andesite_alloy>, <item:minecraft:air>, <item:create:andesite_alloy>]]);
 
 //Hooper
 craftingTable.remove(<item:minecraft:hopper>);
 craftingTable.addShaped("minecraft/hopper", <item:minecraft:hopper>, [[<item:create:andesite_alloy>, <item:minecraft:air>, <item:create:andesite_alloy>],[<item:create:andesite_alloy>, <item:minecraft:chest>, <item:create:andesite_alloy>], [<item:minecraft:air>,<item:create:andesite_alloy>,<item:minecraft:air>]]);
 
 //Guardian Beam Defense
-<recipetype:create:mechanical_crafting>.remove(<item:creategbd:beam_reactor_helmet>);
 <recipetype:create:mechanical_crafting>.remove(<item:creategbd:basic_laser_turret>);
 <recipetype:create:mechanical_crafting>.remove(<item:creategbd:advanced_laser_turret>);
 
@@ -31,8 +30,8 @@ craftingTable.addShaped("basic_laser_turret", <item:creategbd:basic_laser_turret
   key: {
     G: {tag: "c:glass_blocks"},
     E: {item: "create:electron_tube"},
-    B: {item: "create:brass_ingot"},
-    A: {item: "spore:armor_fragment"},
+    B: {item: "kubejs:fungal_scales"},
+    A: {item: "create_enchantment_industry:super_experience_nugget"},
     S: {item: "create:shaft"}
     }, 
   pattern: [
@@ -57,4 +56,9 @@ craftingTable.addShaped("create/crafting/logistics/pulse_timer", <item:create:pu
 <recipetype:create:crushing>.removeByName("create:crushing/ochrum_recycling");
 <recipetype:create:splashing>.removeByName("create:splashing/gravel");
 
+//Ice
+<recipetype:create:deploying>.addJsonRecipe("ice_1", {type: "create:deploying", results: [{id: "minecraft:packed_ice"}], ingredients: [{item: "minecraft:ice"}, {item: "kubejs:fungal_scales"}]});
 
+<recipetype:create:deploying>.addJsonRecipe("ice_2", {type: "create:deploying", results: [{id: "minecraft:blue_ice"}], ingredients: [{item: "minecraft:packed_ice"}, {item: "kubejs:fungal_scales"}]});
+
+<recipetype:create_dragons_plus:freezing>.removeByName("create_dragons_plus:freezing/blue_ice_from_packed_ice");

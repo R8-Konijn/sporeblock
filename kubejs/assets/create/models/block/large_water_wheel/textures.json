@@ -1,0 +1,13 @@
+{
+	"parent": "block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"axis": "create:block/axis",
+		"axis_top": "create:block/axis_top",
+		"metal": "create:block/waterwheel_metal",
+		"log": "spore:block/rotten_wood",
+		"planks": "spore:block/rotten_plank1",
+		"log_top": "spore:block/rotten_wood_top",
+		"particle": "#planks"
+	}
+}

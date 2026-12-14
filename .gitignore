@@ -2247,3 +2247,6 @@ config/kubejsstudio.json
 /config
 /kubejsstudio
 mods/kubejsstudio-neoforge-1.21.1-1.4.0.jar
+/debug
+mods/.index/enchantment-descriptions.pw.toml
+mods/.index/packdev-toolkit.pw.toml

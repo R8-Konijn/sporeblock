@@ -10,10 +10,6 @@ import crafttweaker.api.recipe.replacement.type.ModsFilteringRule;
 <recipetype:create:milling>.removeByName("create_enchantment_industry:compacting/experience_cake_base");
 <recipetype:create:compacting>.addJsonRecipe("new_experience_cake_base", {type: "create:compacting", results: [{id: "create_enchantment_industry:experience_cake_base"}], ingredients: [{tag: "c:eggs"}, {item: "kubejs:fungal_scales"},{item: "create_enchantment_industry:super_experience_nugget"}]});
 
-// Blaze Enchanter recipe
-smithing.removeByName("create_enchantment_industry:smithing/blaze_enchanter");
-//Todo
-
 // Blaze Forger recipe
 smithing.removeByName("create_enchantment_industry:smithing/blaze_forger");
 //Todo
@@ -21,3 +17,6 @@ smithing.removeByName("create_enchantment_industry:smithing/blaze_forger");
 // Experience Lantern
 craftingTable.remove(<item:create_enchantment_industry:experience_lantern>);
 craftingTable.addShaped("experience_lantern", <item:create_enchantment_industry:experience_lantern>, [[<item:minecraft:air>, <item:create:experience_block>, <item:minecraft:air>], [<item:minecraft:air>, <tag:item:minecraft:wool>,<item:minecraft:air>], [<item:minecraft:air>,<item:create:copper_casing>,<item:minecraft:air>]]);
+
+//Exp hatch
+craftingTable.addShapeless("exp_hatch", <item:create_enchantment_industry:experience_hatch>, [<item:create:item_hatch>]);

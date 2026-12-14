@@ -17,6 +17,7 @@ craftingTable.addShaped("rotten_planks", <item:spore:rotten_planks>*4, [[<item:s
 craftingTable.addShaped("rotten_planks_2", <item:spore:rotten_planks>*4, [[<item:kubejs:stripped_rotten_log>]]);
 <tag:item:minecraft:logs>.add(<item:kubejs:stripped_rotten_log>);
 <tag:item:minecraft:logs_that_burn>.add(<item:kubejs:stripped_rotten_log>);
+<tag:item:c:stripped_woods>.add(<item:kubejs:stripped_rotten_log>);
 <tag:item:c:stripped_logs>.add(<item:kubejs:stripped_rotten_log>);
 
 furnace.remove(<item:minecraft:charcoal>);
@@ -26,7 +27,7 @@ furnace.addRecipe("new_charcoal", <item:minecraft:charcoal>*2, <tag:item:minecra
 //Zinc & Andesite
 craftingTable.addShaped("new_smooth_stone", <item:minecraft:stone>*4, [[<item:minecraft:cobblestone>, <item:minecraft:cobblestone>],[<item:minecraft:cobblestone>,<item:minecraft:cobblestone>]]);
 furnace.remove(<item:minecraft:stone>);
-furnace.addRecipe("zinc", <item:create:zinc_nugget>, <item:minecraft:cobblestone>, 0.1, 200);
+furnace.addRecipe("zinc", <item:create:zinc_nugget>, <item:minecraft:cobblestone>, 0.1, 50);
 
 craftingTable.addShapeless("new_andesite", <item:minecraft:andesite>, [<item:minecraft:cobblestone>, <item:spore:biomass>]);
 
@@ -54,6 +55,7 @@ craftingTable.addShaped("rotten_slab", <item:spore:rotten_slab>*6, [[<item:spore
 
 //Copper, Super Glue, Pipes
 <recipetype:create:mixing>.addJsonRecipe("new_copper_nugget", {type: "create:mixing", results: [{id: "create:copper_nugget"}], ingredients: [{item: "create:zinc_nugget"}, {type: "neoforge:single", fluid: "spore:bile", amount: 100}]});
+<recipetype:create:compacting>.addJsonRecipe("new_copper_ingot", {type: "create:compacting", results: [{id: "minecraft:copper_ingot"}], ingredients: [{item: "create:zinc_ingot"}, {type: "neoforge:single", fluid: "spore:bile", amount: 900}]});
 
 craftingTable.addShaped("create/super_glue_2", <item:create:super_glue>, [[<tag:item:c:slimeballs>, <tag:item:c:plates/copper>], [<tag:item:c:nuggets/copper>, <tag:item:c:slimeballs>]]);
 

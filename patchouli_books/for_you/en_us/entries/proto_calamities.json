@@ -13,7 +13,7 @@
         },
         {
             "type": "patchouli:text",
-            "text": "Most of the time, the Womb will give birth to a Hohlfresser, a worm-like calamity capable of digging through blocks. However, if the targeted living entity was close to the bedrock layer when it was detected (y>90), it might try to create a flying calamity instead."
+            "text": "Most of the time, the Womb will give birth to a Hohlfresser, a worm-like calamity capable of digging through blocks. However, if the targeted living entity was close to the bedrock layer when it was detected (y>90), it might try to create a flying calamity instead. Note that $(l:inf_aquatic_mound)Underwater Mounds$(/l) can also eventually transform into a Grakensenker, an aquatic Calamity."
         }
     ]
 }

@@ -15,7 +15,7 @@
       "id": "create:andesite_casing"
     },
     "title": "The Andesite Age",
-    "description": "Use an axe to strip a Decayed Log, then apply an Andesite Alloy to it",
+    "description": "Use an axe to strip a Decayed Log, then apply an Andesite Alloy to it. The Andesite Casing is used to craft many different Create machines.",
     "frame": "task"
   },
   "parents": [

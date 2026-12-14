@@ -59,3 +59,10 @@ craftingTable.addShaped("gas_mask", <item:spore:gas_mask>, [[<item:minecraft:iro
 //Bile Bucket recipes replacements
 <recipetype:create:filling>.addJsonRecipe("create/filling/gastric_reagent", {type: "create:filling", results: [{id: "spore:gastric_reagent"}], ingredients: [{item: "spore:symbiotic_reagent"}, {type: "neoforge:single", fluid: "spore:bile", amount: 3000}]});
 <recipetype:create:filling>.addJsonRecipe("create/filling/bile_tumor", {type: "create:filling", results: [{id: "spore:bile_tumor"}], ingredients: [{item: "spore:tumor"}, {type: "neoforge:single", fluid: "spore:bile", amount: 125}]});
+
+//Reagents
+craftingTable.remove(<item:spore:symbiotic_reagent>);
+craftingTable.remove(<item:spore:cryogenic_reagent>);
+craftingTable.remove(<item:spore:corrosive_reagent>);
+craftingTable.remove(<item:spore:serrated_reagent>);
+craftingTable.remove(<item:spore:voracious_reagent>);

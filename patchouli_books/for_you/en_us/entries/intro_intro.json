@@ -6,7 +6,7 @@
     "pages": [
         {
             "type": "patchouli:text",
-            "text": "SporeBlock is a Stoneblock modpack about getting your resources from a dangerous fungal infection you will need to keep under control. There are no ores to mine: you will get most of what you need from the infection. The achievements will guide you through the progression of this modpack. You will find the Mound in the other room. Your final goal will be crafting the $(l)Creative Motor$(), to prove your ability to control the infection."
+            "text": "SporeBlock is a Stoneblock modpack about getting your resources from a dangerous fungal infection you will need to keep under control. There are no ores to mine: you will get most of what you need from the infection. $(l)The achievements will guide you through the progression of this modpack.$() You will find the Mound in the other room. Your final goal will be crafting the $(l)Creative Motor$(), to prove your ability to control the infection."
         },
         {
             "type": "patchouli:image",
@@ -20,7 +20,7 @@
         },
         {
             "type": "patchouli:text",
-            "text": "At first, you will not be able to prevent the Mound for infesting the area around it, manually removing the foliage blocks. Eventually, you might want to look into automated ways to harvest the foliages the Mound grow around it, and control the creatures it will be able to summon once it reaches Stage 4."
+            "text": "At first, you will not be able to prevent the Mound for infesting the area around it, aside from manually removing the foliage blocks. Eventually, you might want to look into automated ways to harvest the foliages the Mound grow around it, and control the creatures it will be able to summon once it reaches Stage 4."
         },
         {
             "type": "patchouli:text",

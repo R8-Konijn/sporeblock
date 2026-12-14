@@ -1,0 +1,19 @@
+{
+    "name": "The Mound Underwater",
+    "icon": "spore:poisoning_lump",
+    "category": "patchouli:inf",
+    "pages": [
+        {
+            "type": "patchouli:text",
+            "text": "Mounds behave differently underwater: they place slightly different foliage blocks, and summon Aquatic Creatures if most of their body (if whatever they have can be called a body) is immerged under water. Killing these creatures is how you will be able to obtain Fungal Scales."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "However, when in contact with water, the Mound will be able to evolve beyond the fourth stage. At the fifth stage, the Mound will be able to summon evolved Spore Creatures, at the 6th these creatures will be able to break blocks, and at the 7th stage the Mound will transform into a Grakenkenser, an aquatic Calamity."
+        },
+        {
+            "type": "patchouli:text",
+            "text": "Note that the Mound will stop evolving past the fourth stage as soon as it loses contact with water. Also note that stage 5+ Mounds have a significantly reduced range of infestation, presumably as they preserve energy to form more dangerous creatures."
+        }
+    ]
+}

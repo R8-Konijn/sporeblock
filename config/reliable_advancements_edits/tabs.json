@@ -1293,6 +1293,7 @@
       "icon": "spore:biomass",
       "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
       "index": 0,
+      "background_rules": "[\n{\n  \"texture\": \"spore:textures/block/calcified_biomass.png\",\n  \"min_y\": 25,\n  \"chance\": 0.1\n},\n{\n  \"texture\": \"spore:textures/block/sicken_biomass.png\",\n  \"min_y\": 25,\n  \"chance\": 0.2\n},\n{\n  \"texture\": \"spore:textures/block/gastric_biomass.png\",\n  \"min_y\": 25,\n  \"chance\": 0.3\n},\n{\n  \"texture\": \"spore:textures/block/biomass.png\",\n  \"min_y\": 25\n},\n{\n\"texture\": \"kubejs:textures/advancements/infected_gravel.png\",\n\"chance\": 0.2,\n  \"min_y\": 8\n},\n\n{\n  \"texture\": \"kubejs:textures/advancements/infected_stone.png\",\n  \"min_y\": 8\n},\n{\n\"texture\": \"kubejs:textures/advancements/infected_stone.png\",\n\"chance\": 0.1\n},\n{\n\"texture\": \"minecraft:textures/block/gravel.png\",\n\"chance\": 0.2\n}\n]",
       "roots": [
         "sporeblock:start",
         "sporeblock:clock",
@@ -1566,6 +1567,14 @@
         "sporeblock:jetpack": [
           98,
           160
+        ],
+        "sporeblock:hyper": [
+          -50,
+          291
+        ],
+        "sporeblock:scales": [
+          -112,
+          244
         ]
       }
     },
@@ -1598,6 +1607,7 @@
       "icon": "spore:poisoning_lump",
       "background": "spore:textures/block/laboratory_block1.png",
       "index": 1,
+      "deleted": true,
       "roots": [
         "sporeblock:placeholder"
       ],
@@ -3865,6 +3875,12 @@
       "tab": "spore:spore",
       "title": "{\"translate\":\"advancement.spore.stahl.title\"}",
       "icon": "spore:stahl_spawnegg"
+    },
+    "sporeblock:placeholder": {
+      "owner": "reliable_advancements:new_tab_2",
+      "tab": "reliable_advancements:new_tab_2",
+      "title": "\"New Advancement\"",
+      "icon": "kubejs:fungal_scales"
     }
   },
   "derived_presentation": {

@@ -121,6 +121,11 @@
         "minecraft:fishing_rod", "minecraft:warped_fungus_on_a_stick", "minecraft:carrot_on_a_stick", "minecraft:infested_stone", "minecraft:infested_cobblestone", "minecraft:infested_stone_bricks",
         "minecraft:infested_cracked_stone_bricks", "minecraft:infested_chiseled_stone_bricks", "minecraft:netherite_upgrade_smithing_template", "ironjetpacks:cell",
         "ironjetpacks:thruster", "ironjetpacks:capacitor", "ironjetpacks:ultimate_coil", "ironjetpacks:elite_coil", "ironjetpacks:advanced_coil", "ironjetpacks:basic_coil", "ironjetpacks:strap",
-        "minecraft:respawn_anchor"]
+        "minecraft:respawn_anchor", "minecraft:coal", "create_enchantment_industry:blaze_enchanter", "create_dragons_plus:fluid_hatch", "creategbd:beam_reactor_helmet",
+        "spore:fang"]
+    },
+    {
+  "action": "remove_enchantment",
+  "enchantments": ["minecraft:sweeping_edge","minecraft:looting","minecraft:density","minecraft:flame","minecraft:aqua_affinity","minecraft:loyalty","minecraft:punch","minecraft:sharpness","minecraft:frost_walker","minecraft:impaling","minecraft:riptide","minecraft:mending","minecraft:protection","minecraft:swift_sneak","minecraft:fire_aspect","minecraft:smite","minecraft:depth_strider","minecraft:vanishing_curse","minecraft:efficiency","minecraft:soul_speed","minecraft:breach","minecraft:fortune","minecraft:multishot","minecraft:channeling","minecraft:binding_curse","create:potato_recovery","minecraft:power","minecraft:projectile_protection","minecraft:fire_protection","minecraft:luck_of_the_sea","minecraft:respiration","minecraft:piercing","minecraft:feather_falling","minecraft:unbreaking","minecraft:lure","minecraft:wind_burst","minecraft:bane_of_arthropods","minecraft:blast_protection","create:capacity","minecraft:thorns"]
     }
 ]
