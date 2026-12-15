@@ -122,7 +122,7 @@
         "minecraft:infested_cracked_stone_bricks", "minecraft:infested_chiseled_stone_bricks", "minecraft:netherite_upgrade_smithing_template", "ironjetpacks:cell",
         "ironjetpacks:thruster", "ironjetpacks:capacitor", "ironjetpacks:ultimate_coil", "ironjetpacks:elite_coil", "ironjetpacks:advanced_coil", "ironjetpacks:basic_coil", "ironjetpacks:strap",
         "minecraft:respawn_anchor", "minecraft:coal", "create_enchantment_industry:blaze_enchanter", "create_dragons_plus:fluid_hatch", "creategbd:beam_reactor_helmet",
-        "spore:fang"]
+        "spore:fang", "minecraft:blue_orchid", "minecraft:cornflower"]
     },
     {
   "action": "remove_enchantment",

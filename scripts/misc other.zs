@@ -71,3 +71,6 @@ craftingTable.addShapeless("lighter", <item:minecraft:flint_and_steel>, [<item:c
 
 <tag:item:sporeblock:ads_achievement>.add(<item:creategbd:basic_laser_turret>);
 <tag:item:sporeblock:ads_achievement>.add(<item:creategbd:advanced_laser_turret>);
+
+//Dye
+craftingTable.addShapeless("blue_dye", <item:minecraft:blue_dye>, [<item:kubejs:fungal_scales>]);
