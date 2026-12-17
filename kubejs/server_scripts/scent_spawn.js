@@ -61,6 +61,7 @@ ServerEvents.tick(event => {
 })
 
 ServerEvents.tick(event => {
+    if (Pausing.eventHandlerServer.serverPaused) return
     if (event.server.tickCount % 6000 !== 1500) return
 
     const level =  event.server.overworld()

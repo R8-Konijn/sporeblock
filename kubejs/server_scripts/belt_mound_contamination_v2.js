@@ -10,9 +10,9 @@ ServerEvents.tick(event => {
     
     const level =  event.server.overworld()
     for (const entity of level.getEntities()) {
-        if (entity.type != "minecraft:creeper") continue
-        //if (entity.nbt.getInt("age") <= 2) continue
-        //if (Math.random() <= 0.9) continue
+        if (entity.type != "spore:mound") continue
+        if (entity.nbt.getInt("age") <= 2) continue
+        if (Math.random() <= 0.9) continue
         let targetBlock = Block.getBlock("create:belt")
         let pos = BlockPos(entity.x, entity.y, entity.z) //mound Position
         let belts = []
