@@ -21,8 +21,8 @@
     "icon": {
       "id": "spore:lab_block"
     },
-    "title": "Building The Laboratory",
-    "description": "Craft Laboratory Blocks. Being tougher than Stone, Spore Organoids such as the Mound cannot grow on top of this block, unless they get infested.",
+    "title": "Containement Procedures",
+    "description": "Craft Laboratory Blocks. Being tougher than Stone, Spore Organoids such as the Mound cannot grow on top of this block, unless they get infested. Spore Creatures generally cannot break them uninfested as well.",
     "frame": "task"
   },
   "parents": [

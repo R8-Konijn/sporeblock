@@ -62,3 +62,6 @@ craftingTable.addShaped("create/crafting/logistics/pulse_timer", <item:create:pu
 <recipetype:create:deploying>.addJsonRecipe("ice_2", {type: "create:deploying", results: [{id: "minecraft:blue_ice"}], ingredients: [{item: "minecraft:packed_ice"}, {item: "kubejs:fungal_scales"}]});
 
 <recipetype:create_dragons_plus:freezing>.removeByName("create_dragons_plus:freezing/blue_ice_from_packed_ice");
+
+//Recycling books
+<recipetype:create:crushing>.addJsonRecipe("create/crushing/enchanted_book_recycling", {type: "create:crushing", processing_time: 200, results: [{id: "minecraft:leather", count: 1},{id: "create:experience_nugget", count: 4},{id: "create_enchantment_industry:super_experience_nugget", count: 2, chance: 0.5}, {id: "create_enchantment_industry:super_experience_nugget", count: 2, chance: 0.5}], ingredients: [{item: "minecraft:enchanted_book"}]});

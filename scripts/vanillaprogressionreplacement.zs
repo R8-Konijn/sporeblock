@@ -165,3 +165,7 @@ craftingTable.addShaped("infested_spawner", <item:spore:overgrown_spawner>, [[<i
 
 <recipetype:create:haunting>.removeByName("create_netherless:crying_obsidian_from_haunting");
 <recipetype:create:mixing>.addJsonRecipe("new_crying_obsidian", {type: "create:mixing", results: [{id: "minecraft:crying_obsidian", count: 1}, {id: "spore:reforged_biomass_w", chance: 0.995}], ingredients: [{item: "spore:reforged_biomass_w"}, {item: "create:powdered_obsidian"}, {item: "create:powdered_obsidian"}, {item: "create:powdered_obsidian"}, {item: "create:powdered_obsidian"}, {item: "create_enchantment_industry:super_experience_nugget"}, {item: "kubejs:fungal_scales"},{item: "kubejs:fungal_scales"}]});
+
+//Knowledge Extractor
+
+

@@ -2250,3 +2250,8 @@ mods/kubejsstudio-neoforge-1.21.1-1.4.0.jar
 /debug
 mods/.index/enchantment-descriptions.pw.toml
 mods/.index/packdev-toolkit.pw.toml
+/mods/.index
+mods/packdev_toolkit-neoforge-1.21.1-2.1.0.jar.disabled
+mods/kubejsstudio-neoforge-1.21.1-1.4.0.jar.disabled
+packdev_toolkit_resource_pack/assets/create/textures/block/piston_inner.png
+/packdev_toolkit_resource_pack

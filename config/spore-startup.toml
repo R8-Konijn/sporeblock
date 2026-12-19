@@ -18,7 +18,7 @@
 	"Maximum number of organoids" = 40
 	"Maximum number of scents" = 30
 	"Dissable despawn system?" = true
-	"Mobs that will not be despawned by the system" = ["spore:proto", "spore:reconstructor", "spore:vanguard", "spore:reaper", "spore:gastgaber", "spore:specter", "spore:inf_construct", "spore:scamper", "spore:hivetumor", "spore:mound"]
+	"Mobs that will not be despawned by the system" = ["spore:proto", "spore:reconstructor",  "spore:reaper", "spore:gastgaber", "spore:specter", "spore:inf_construct", "spore:scamper", "spore:hivetumor", "spore:mound"]
 
 [Compatibilities]
 	#Default true
@@ -991,7 +991,7 @@
 		"Sets The size of the Vanguard raid" = 8
 		"Raid Mobs , mob_id|value" = ["spore:inf_pillager|60", "spore:inf_witch|30", "spore:inf_vindicator|40", "spore:inf_evoker|50", "spore:stalker|20", "spore:brute|20", "spore:volatile|20", "spore:mephitic|20"]
 		#Should a Vanguard load chunks on its way towards a village ?
-		"Default true" = true
+		"Default true" = false
 
 	[Mobs.Plagued]
 		#Default 15

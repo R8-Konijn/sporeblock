@@ -1,6 +1,8 @@
 {
   "balm:jade": null,
   "corpse:corpse": null,
+  "custommachinery:machine_component_provider": null,
+  "custommachinery:machine_server_data_provider": null,
   "gravestone:grave": null,
   "item_descriptions:block_descriptions": null,
   "item_descriptions:entity_descriptions": null,
@@ -19,6 +21,8 @@
   "jade_access:entity_variant": null,
   "jade_access:held_item": null,
   "jade_access:sign": null,
+  "mbd2:multiblock_provider": null,
+  "mbd2:recipe_logic_provider": null,
   "minecraft:animal_owner": null,
   "minecraft:armor_stand": null,
   "minecraft:beehive": null,

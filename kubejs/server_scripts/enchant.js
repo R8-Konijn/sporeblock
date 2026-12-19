@@ -11,6 +11,7 @@ ServerEvents.loaded(event => {
   registry.keySet().forEach(id => {
     bonk.push(id.toString())
   })
+    bonk.sort()
     console.info(JSON.stringify(bonk))
 })
 */

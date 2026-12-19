@@ -1,5 +1,12 @@
-{
-  "swapper": {
-    "spore:biomass_lump": "spore:hive_spawn"
+[
+  {
+    "inputs": ["spore:biomass_lump"],
+    "output": "spore:biomass_lump"
+  },
+  {
+    "inputs": ["minecraft:stone"],
+    "output": "minecraft:bedrock",
+    "max_y": 0,
+    "retrogen": false
   }
-}
+]
