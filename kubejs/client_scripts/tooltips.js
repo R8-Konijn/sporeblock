@@ -53,6 +53,7 @@ ItemEvents.modifyTooltips(event => {
   event.add('kubejs:fungal_scales', "\u00a77Dropped by Aquatic Spore Creatures. Evolved Aquatic creatures drop larger quantities.")
   event.add('create:powdered_obsidian', '\u00a77Infest Obsidian to soften it and be able to crush it into Powdered Obsidian.'),
   event.add('create_enchantment_industry:super_experience_nugget', '\u00a77Dropped by Hyper-Evolved Spore creatures.')
+  event.add('create_enchantment_industry:super_experience_nugget', '\u00a77When processed by a Mechanical Grindstone, Super Experience produces 10 times more Liquid Experience than regular Experience Nuggets.')
   event.add('minecraft:crying_obsidian', '\u00a77Cannot be infested or broken by Spore creatures in a huge majority of circumstances. The ultimate defense block against Spore.')
   event.add('create:zinc_ingot', '\u00a77This is NOT an Andesite Alloy. Do not try to apply this to stripped logs, I have seen people try this too many times.')
   event.add('create:experience_nugget', '\u00a77Crushing Wheels can drop Experience Nuggets when crushing creatures.')
