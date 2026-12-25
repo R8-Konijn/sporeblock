@@ -1,7 +1,7 @@
 {
     "name": "Manual Of Funky Biology",
     "version": 1,
-    "landing_text": "This book pauses the game when open (Singleplayer only)",
+    "landing_text": "This book pauses the game when open (Singleplayer only). THE MATRIARCH IS NOT INCLUDED YET IN THIS MODPACK, BUT WILL BE IN A FUTURE UPDATE!",
     "creative_tab": "minecraft:tools_and_utilities",
     "use_resource_pack": false,
     "model": "patchouli:book_red",

@@ -1346,7 +1346,7 @@
         ],
         "sporeblock:iron_nugget": [
           0,
-          118
+          114
         ],
         "sporeblock:miller": [
           -56,
@@ -1358,7 +1358,7 @@
         ],
         "sporeblock:blazeburner": [
           0,
-          160
+          145
         ],
         "sporeblock:clock": [
           127,
@@ -1409,31 +1409,31 @@
           199
         ],
         "sporeblock:armor_fragment": [
-          -71,
-          160
+          -64,
+          146
         ],
         "sporeblock:surgery_table": [
-          -109,
-          160
+          -100,
+          146
         ],
         "sporeblock:incubator": [
-          -147,
-          160
+          -134,
+          146
         ],
         "sporeblock:egg": [
-          -50,
-          195
+          -46,
+          182
         ],
         "sporeblock:lab_blocks": [
           60,
           330
         ],
         "sporeblock:mooshroom": [
-          -17,
-          213
+          -16,
+          199
         ],
         "sporeblock:brain": [
-          27,
+          19,
           330
         ],
         "minecraft:hyperevolve": [
@@ -1466,14 +1466,14 @@
         ],
         "sporeblock:snowball": [
           25,
-          213
+          219
         ],
         "sporeblock:cdu": [
           25,
           244
         ],
         "sporeblock:reforged_biomass": [
-          -26,
+          -19,
           330
         ],
         "sporeblock:final": [
@@ -1482,11 +1482,11 @@
         ],
         "sporeblock:what_the_fuck": [
           0,
-          411
+          406
         ],
         "sporeblock:creative_motor": [
           0,
-          372
+          371
         ],
         "sporeblock:go_touch_grass": [
           0,
@@ -1501,12 +1501,12 @@
           98
         ],
         "sporeblock:basic_turret": [
-          -110,
-          185
+          -100,
+          171
         ],
         "sporeblock:advanced_turret": [
-          -147,
-          185
+          -134,
+          171
         ],
         "sporeblock:large_waterwheel": [
           93,
@@ -1530,10 +1530,10 @@
         ],
         "sporeblock:crusher": [
           30,
-          160
+          145
         ],
         "sporeblock:infested_spawner": [
-          60,
+          61,
           196
         ],
         "sporeblock:emerald_hammer": [
@@ -1557,8 +1557,8 @@
           129
         ],
         "sporeblock:energy_generator": [
-          65,
-          160
+          61,
+          145
         ],
         "sporeblock:modification_table": [
           131,
@@ -1569,24 +1569,24 @@
           160
         ],
         "sporeblock:hyper": [
-          -71,
-          330
+          -64,
+          261
         ],
         "sporeblock:scales": [
-          -110,
-          239
+          -100,
+          225
         ],
         "sporeblock:crying_obsidian": [
-          -110,
-          274
+          -100,
+          261
         ],
         "sporeblock:knowledge_extractor": [
-          -109,
-          330
+          -64,
+          297
         ],
         "sporeblock:blaze_forger": [
-          -109,
-          368
+          -100,
+          297
         ]
       }
     },

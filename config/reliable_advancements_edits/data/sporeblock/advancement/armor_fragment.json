@@ -22,7 +22,7 @@
       "id": "spore:armor_fragment"
     },
     "title": "You Need Skincare",
-    "description": "Kill an Evolved Spore creature to get a piece of Armor Fragment. Spore Creatures evolve after being alive for some time. Do not let them alive for too long though, or they might evolve again...",
+    "description": "Kill an Evolved Spore creature to get a piece of Armor Fragment. Armor Fragments can be used on Spore creatures to make them evolve faster. Spore Creatures evolve after being alive for some time. Do not let them alive for too long though, or they might evolve again...",
     "frame": "task"
   },
   "parents": [

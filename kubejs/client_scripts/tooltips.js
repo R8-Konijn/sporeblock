@@ -70,4 +70,5 @@ ItemEvents.modifyTooltips(event => {
   event.add('spore:acid_vial', '\u00a77Acidic Assassin ammo')
   event.add('spore:bile_vial', '\u00a77Bile Blaster ammo')
   event.add('spore:toxin_vial', '\u00a77Toxic Terroriser ammo')
+  event.add('spore:armor_fragment', '\u00a77Apply on a Spore creature by right clicking or with a deployer to help it evolve. The Armor Fragment will be consumed even if the creature has no Evolution, however.')
 })

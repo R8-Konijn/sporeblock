@@ -16,7 +16,7 @@
       "egg"
     ]
   ],
-  "parent": "sporeblock:blazeburner",
+  "parent": "sporeblock:armor_fragment",
   "display": {
     "icon": {
       "id": "minecraft:egg"
@@ -26,7 +26,6 @@
     "frame": "task"
   },
   "parents": [
-    "sporeblock:blazeburner",
     "sporeblock:armor_fragment"
   ]
 }

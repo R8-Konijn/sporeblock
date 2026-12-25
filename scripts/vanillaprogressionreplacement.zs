@@ -41,7 +41,7 @@ craftingTable.remove(<item:create:whisk>);
 craftingTable.addShaped("new_whisk", <item:create:whisk>,[[<item:minecraft:air>, <item:create:andesite_alloy>, <item:minecraft:air>], [<item:create:andesite_alloy>, <item:create:andesite_alloy>, <item:create:andesite_alloy>]]);
 
 craftingTable.remove(<item:create:mechanical_press>);
-craftingTable.addShaped("create/mechanical_press", <item:create:mechanical_press>, [[<item:create:shaft>], [<item:create:andesite_casing>], [<tag:item:c:storage_blocks/andesite_alloy>]]);
+craftingTable.addShaped("create/mechanical_press", <item:create:mechanical_press>, [[<item:create:shaft>], [<item:create:andesite_casing>], [<item:create:andesite_alloy>]]);
 
 <recipetype:create:mixing>.addJsonRecipe("spore_bile_", {type: "create:mixing", results: [{id: "spore:bile", amount: 100}], ingredients: [{item: "spore:biomass"}]});
 
